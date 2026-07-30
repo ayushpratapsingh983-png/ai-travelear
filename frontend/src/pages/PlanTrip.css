@@ -1,0 +1,99 @@
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: transparent;
+}
+
+.formWrapper {
+  width: 100%;
+  max-width: 580px;
+}
+
+.formCard {
+  padding: 40px;
+  text-align: center;
+}
+
+.subtitle {
+  margin-bottom: 24px;
+  color: var(--c-muted);
+}
+
+.form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  color: var(--c-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--c-border);
+  background: rgba(11, 14, 30, 0.6);
+  color: var(--c-text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: rgba(0, 245, 212, 0.6);
+  box-shadow: 0 0 0 3px rgba(0, 245, 212, 0.15);
+}
+
+.form-group select option {
+  background: var(--c-bg-2);
+  color: var(--c-text);
+}
+
+.row {
+  display: flex;
+  gap: 14px;
+}
+
+@media (max-width: 540px) {
+  .row { flex-direction: column; gap: 0; }
+}
+
+/* AI LOADING */
+.aiLoading {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.aiLoading .typing {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.aiLoading .typing span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--c-cyan), var(--c-purple));
+  animation: blink 1.4s infinite ease-in-out;
+}
+
+.aiLoading .typing span:nth-child(2) { animation-delay: 0.2s; }
+.aiLoading .typing span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes blink {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30%           { transform: translateY(-8px); opacity: 1; }
+}
